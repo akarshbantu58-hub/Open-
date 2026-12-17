@@ -1,0 +1,6 @@
+{
+  "name": "GlassOS",
+  "description": "Custom wallpaper studio and iOS 27-inspired Liquid Glass launcher with lock screen clock, charging pill, and live notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

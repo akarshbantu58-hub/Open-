@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">GlassOS</string>
+    <string name="notification_listener_label">GlassOS Lock Screen Notifications</string>
+    <string name="swipe_up_to_unlock">Swipe up to unlock</string>
+    <string name="search_apps_hint">Search apps &amp; actions</string>
+</resources>
